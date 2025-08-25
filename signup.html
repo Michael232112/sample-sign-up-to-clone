@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up for free - Better Stack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #1a1d29;
+        }
+        .gradient-button {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        }
+        .input-field {
+            background-color: #2a2d3a;
+            border: 1px solid #3a3d4a;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: #6366f1;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <div class="p-6">
+        <a href="#" class="flex items-center text-gray-300 hover:text-white transition-colors">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+            Back to Better Stack
+        </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex items-center justify-center px-6">
+        <div class="w-full max-w-sm">
+            <!-- Logo -->
+            <div class="flex justify-center mb-8">
+                <svg class="w-12 h-12 text-white" viewBox="0 0 48 48" fill="currentColor">
+                    <path d="M8 12c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4zm8 0c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4zm8 0c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4z"/>
+                    <path d="M12 20c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm12 0c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm12 0c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/>
+                </svg>
+            </div>
+
+            <!-- Title -->
+            <h1 class="text-white text-2xl font-semibold text-center mb-2">Sign up for free</h1>
+            
+            <!-- Subtitle -->
+            <p class="text-gray-400 text-center mb-8">
+                Already have an account? 
+                <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors">Sign in</a>.
+            </p>
+
+            <!-- Form -->
+            <form class="space-y-6">
+                <!-- Email Input -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-2">E-mail</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email"
+                        placeholder="alexsmith.mobbin@gmail.com"
+                        class="input-field w-full px-4 py-3 rounded-lg text-white placeholder-gray-500 transition-colors"
+                    >
+                </div>
+
+                <!-- Submit Button -->
+                <button 
+                    type="submit" 
+                    class="gradient-button w-full py-3 px-4 rounded-lg text-white font-medium hover:opacity-90 transition-opacity"
+                >
+                    Send me a magic link
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="p-6">
+        <!-- Terms -->
+        <div class="text-center mb-8">
+            <p class="text-gray-500 text-sm">
+                You acknowledge that you read, and agree to our 
+                <a href="#" class="text-gray-400 hover:text-gray-300 transition-colors underline">Terms of Service</a> 
+                and our 
+                <a href="#" class="text-gray-400 hover:text-gray-300 transition-colors underline">Privacy Policy</a>
+            </p>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="flex items-center justify-between bg-gray-800 rounded-lg px-6 py-4">
+            <div class="flex items-center">
+                <svg class="w-6 h-6 text-white mr-3" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 12c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4zm8 0c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4-4-1.79-4-4z"/>
+                </svg>
+                <span class="text-white font-semibold text-lg">Better Stack</span>
+            </div>
+            <div class="flex items-center text-gray-400">
+                <span class="text-sm mr-2">curated by</span>
+                <svg class="w-20 h-6" viewBox="0 0 80 24" fill="currentColor">
+                    <text x="0" y="16" class="text-sm font-semibold">Mobbin</text>
+                </svg>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
